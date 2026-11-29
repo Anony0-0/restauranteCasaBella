@@ -1,4 +1,4 @@
-# 🍝 Restaurante Italiano Casa Bella
+# Restaurante Italiano Casa Bella
 
 Sistema completo de gestão para um restaurante fictício, desenvolvido como **projeto extensionista acadêmico**. O projeto reúne um **site com área do cliente e painel administrativo** (Java + JSP), uma **API REST** e um **aplicativo mobile (Flutter)** para uso dos funcionários.
 
