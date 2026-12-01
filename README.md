@@ -308,14 +308,26 @@ http://SEU_IP:8080/CasaBellaProjeto-1.0-SNAPSHOT/api
 
 ## 👥 Autores
 
-<!-- Preencha com os nomes e links do GitHub de cada integrante -->
-
 - Alana Rafaela (https://github.com/Anony0-0)
-  
+
+- Christhian Kauã 
+
 - Elenice Alexandre (https://github.com/elenicealexandresantos-beep)
+
+- Gabriel de Souza
+
+- Guilherme Cosme
+
+- Guilherme Francisquini
+
+- Gustavo Hitzschky 
   
 - Juan Leite (https://github.com/JuanLeite7)
 
+- Leonardo Barreto
+
+- Patricia Kaiane
+  
 ---
 
 📚 Projeto desenvolvido para fins acadêmicos (projeto extensionista de faculdade).
